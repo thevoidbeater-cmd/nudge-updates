@@ -1,6 +1,6 @@
 {
-  "version": "1.2.0",
-  "url": "https://github.com/thevoidbeater-cmd/nudge-updates/releases/download/v1.2.0/NudgeSetup-1.2.0.exe",
-  "sha256": "a7a1b17ef67f92aefd6626654727c686de9c0c6541825de4f0721af3b83d8e8b",
-  "notes": "Nudge 1.2.0 initial release"
+  "version": "1.2.1",
+  "url": "https://github.com/thevoidbeater-cmd/nudge-updates/releases/download/v1.2.1/NudgeSetup-1.2.1.exe",
+  "sha256": "fcb05ef2711de54781b7183711a6bf51aa2bb59ab5d1413a293a23fe79e85419",
+  "notes": "Nudge 1.2.1 release"
 }
