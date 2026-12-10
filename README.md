@@ -6,7 +6,7 @@ Nudge is a small Windows app that sits in your system tray. No accounts, no trac
 [![Download Nudge](https://img.shields.io/badge/Download-Nudge%20for%20Windows-2ea44f?style=for-the-badge)](https://github.com/thevoidbeater-cmd/nudge-updates/releases/latest)
 [![Buy Nudge Pro](https://img.shields.io/badge/Buy-Nudge%20Pro-f5c04f?style=for-the-badge)](https://buy.polar.sh/polar_cl_10ipZpnrFLRdNJh0IokIHEN7h1s0WOvWrWoI91qhkpJ)
 [![Site](https://img.shields.io/badge/Site-2ea44f?style=for-the-badge)](https://thevoidbeater-cmd.github.io/nudge-site/)
-[![Build Passing](https://img.shields.io/badge/build-passing-brightgreen?style=for-the-badge)](https://www.virustotal.com/gui/file/49ce420c294c5acb389fae96b03a6011d33d677b0f35b6db188cb3bacd78a305?nocache=1))
+[![Build Passing](https://img.shields.io/badge/virus-total-brightgreen?style=for-the-badge)](https://www.virustotal.com/gui/file/49ce420c294c5acb389fae96b03a6011d33d677b0f35b6db188cb3bacd78a305?nocache=1)
 
 
 ---
